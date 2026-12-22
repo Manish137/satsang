@@ -137,6 +137,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 40;
+  background: var(--bg);
   background: color-mix(in srgb, var(--bg) 92%, transparent);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -391,6 +392,10 @@ button {
 
 .resume-play-badge {
   position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
   inset: 0;
   display: flex;
   align-items: center;
@@ -477,6 +482,7 @@ button {
 
 /* My Daily List Hero Panel */
 .daily-panel {
+  background: var(--bg-elevated);
   background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 10%, var(--bg-elevated)), var(--bg-elevated) 72%);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -971,6 +977,10 @@ button {
 /* Full Player Overlay */
 .player-overlay {
   position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
   inset: 0;
   z-index: 80;
   background: var(--bg);
@@ -1239,6 +1249,10 @@ button {
 /* OLED Night Dimmer Curtain */
 .dim-curtain {
   position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
   inset: 0;
   z-index: 120;
   background: #030201;

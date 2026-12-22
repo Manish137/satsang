@@ -136,8 +136,10 @@ def format_duration(sec: int) -> str:
 
 
 def clean_title(title: str) -> str:
-    t = re.sub(r"\s+", " ", title).strip()
-    t = re.sub(r"\s*\|\s*$", "", t)
+    t = re.sub(r"@[A-Za-z0-9_.-]+", "", title)
+    t = re.sub(r"\s*\|\s*(?=\||$)", "", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"[\s|·-]+$", "", t).strip()
     return t
 
 
