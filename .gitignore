@@ -1,0 +1,14 @@
+# Build outputs & local caches
+android/build-direct/
+android/app/src/main/assets/
+dist/
+data/discovered_raw.json
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.log
+__pycache__/
+.DS_Store
+test_screenshots/

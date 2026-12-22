@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="morning">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#FAF6F0" id="meta-theme-color">
+  <meta name="description" content="Satsang — A calm, ad-free library of official Art of Living &amp; Gurudev Sri Sri Ravi Shankar prayers, Guru Puja, chants, Satsang bhajans, guided meditations, and Sudarshan Kriya-friendly music.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Satsang — Art of Living Prayers, Chants &amp; Bhajans</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to library</a>
+
+  <!-- Top Bar -->
+  <header class="app-header" role="banner">
+    <div class="header-inner">
+      <div class="brand" id="brand-home" role="button" tabindex="0" aria-label="Satsang Home">
+        <img src="./icons/icon-192.png" alt="" class="brand-icon" width="40" height="40">
+        <div class="brand-text">
+          <h1 class="brand-title">Satsang</h1>
+          <p class="brand-subtitle">Art of Living · Official Library</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="btn-theme-toggle" aria-label="Switch between Calm Morning and Evening Dark theme" title="Switch Morning / Evening theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="btn-settings" aria-label="Library updates and settings" title="Weekly updates &amp; settings">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-wrap">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search Guru Puja, Om Namah Shivaya, bhajans, meditations…"
+          autocomplete="off"
+          aria-label="Search prayers, chants, bhajans, and meditations"
+        >
+        <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Section Navigation Chips -->
+    <nav class="section-nav" aria-label="Library sections">
+      <div class="chip-row" id="section-chips" role="tablist">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <!-- Continue Listening Card (visible when last-played exists) -->
+    <section id="resume-banner" class="resume-banner" hidden aria-label="Continue listening">
+      <div class="resume-thumb-wrap">
+        <img id="resume-thumb" src="" alt="" class="resume-thumb" width="112" height="63">
+        <span class="resume-play-badge" aria-hidden="true">▶</span>
+      </div>
+      <div class="resume-info">
+        <span class="resume-kicker">Continue Listening</span>
+        <h2 id="resume-title" class="resume-title"></h2>
+        <p id="resume-meta" class="resume-meta"></p>
+      </div>
+      <button type="button" id="btn-resume-play" class="btn-primary btn-resume">Resume</button>
+    </section>
+
+    <!-- Dynamic Library View (Home / My Daily List / Single Section / Search Results) -->
+    <div id="library-root" class="library-root" aria-live="polite">
+      <div class="loading-state">
+        <div class="lotus-pulse" aria-hidden="true">✦</div>
+        <p>Opening your Satsang library…</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Persistent Mini Player Bar (shown when player is minimized while active) -->
+  <div id="mini-player" class="mini-player" hidden role="region" aria-label="Now playing bar">
+    <button type="button" id="mini-expand" class="mini-main" aria-label="Open player">
+      <img id="mini-thumb" src="" alt="" class="mini-thumb" width="56" height="32">
+      <div class="mini-meta">
+        <span id="mini-title" class="mini-title"></span>
+        <span id="mini-sub" class="mini-sub"></span>
+      </div>
+    </button>
+    <div class="mini-controls">
+      <button type="button" id="mini-play-pause" class="icon-btn mini-btn" aria-label="Play or pause">
+        <span id="mini-play-icon" aria-hidden="true">❚❚</span>
+      </button>
+      <button type="button" id="mini-close" class="icon-btn mini-btn" aria-label="Stop and close player">
+        <span aria-hidden="true">✕</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Full Player Overlay -->
+  <div id="player-overlay" class="player-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="player-track-title">
+    <div class="player-shell">
+      <div class="player-topbar">
+        <button type="button" id="player-minimize" class="icon-btn" aria-label="Minimize player">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+
+        <div class="mode-switch" role="group" aria-label="Player mode">
+          <button type="button" id="mode-watch" class="mode-pill is-active" aria-pressed="true">Video</button>
+          <button type="button" id="mode-listen" class="mode-pill" aria-pressed="false">Calm Listen</button>
+        </div>
+
+        <button type="button" id="player-close" class="icon-btn" aria-label="Stop and close player">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Queue indicator when playing My Daily List in order -->
+      <div id="queue-banner" class="queue-banner" hidden>
+        <span id="queue-status-text">Playing 1 of 4 · My Daily List</span>
+        <button type="button" id="queue-stop" class="queue-stop-btn">Exit list</button>
+      </div>
+
+      <!-- Stage: Official YouTube Embed OR Official Offline Audio -->
+      <div class="player-stage" id="player-stage">
+        <div class="yt-frame-box" id="yt-frame-box">
+          <div id="yt-player-mount"></div>
+        </div>
+
+        <!-- Calm Listen Artwork View (overlays cleanly while keeping official YouTube player running) -->
+        <div class="listen-art-card" id="listen-art-card" hidden>
+          <img id="listen-art-img" src="" alt="" class="listen-art-img" width="480" height="270">
+          <div class="listen-status-row">
+            <span id="listen-source-badge" class="source-pill">Official YouTube Player</span>
+            <span id="sleep-badge-live" class="sleep-pill" hidden></span>
+          </div>
+        </div>
+
+        <!-- Native HTML5 Audio element used ONLY when playing an official free Art of Living offline audio file -->
+        <audio id="offline-audio" preload="metadata" hidden></audio>
+      </div>
+
+      <!-- Track Details -->
+      <div class="player-info">
+        <h2 id="player-track-title" class="player-track-title"></h2>
+        <p id="player-track-meta" class="player-track-meta"></p>
+      </div>
+
+      <!-- Seek Bar -->
+      <div class="seek-area">
+        <input type="range" id="seek-slider" class="seek-slider" min="0" max="100" value="0" step="1" aria-label="Playback position">
+        <div class="time-row">
+          <span id="time-current">0:00</span>
+          <span id="time-total">0:00</span>
+        </div>
+      </div>
+
+      <!-- Primary Transport Controls -->
+      <div class="transport-row">
+        <button type="button" id="btn-prev" class="transport-btn" aria-label="Previous item" title="Previous in list">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+            <path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="btn-back-15" class="transport-btn transport-skip" aria-label="Back 15 seconds">-15s</button>
+
+        <button type="button" id="btn-play-pause" class="transport-play" aria-label="Play or pause">
+          <span id="play-pause-glyph" aria-hidden="true">❚❚</span>
+        </button>
+
+        <button type="button" id="btn-fwd-15" class="transport-btn transport-skip" aria-label="Forward 15 seconds">+15s</button>
+
+        <button type="button" id="btn-next" class="transport-btn" aria-label="Next item" title="Next in list">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+            <path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Utility Controls: Loop One, Sleep Timer, Favourite, Download, Night Dim -->
+      <div class="player-tools">
+        <button type="button" id="btn-loop" class="tool-chip" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m17 2 4 4-4 4"></path>
+            <path d="M3 11v-1a4 4 0 0 1 4-4h14"></path>
+            <path d="m7 22-4-4 4-4"></path>
+            <path d="M21 13v1a4 4 0 0 1-4 4H3"></path>
+          </svg>
+          <span id="loop-label">Loop One</span>
+        </button>
+
+        <button type="button" id="btn-sleep" class="tool-chip" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="13" r="8"></circle>
+            <path d="M12 9v4l2.5 1.5M5 3 2 6M22 6l-3-3"></path>
+          </svg>
+          <span id="sleep-label">Sleep Timer</span>
+        </button>
+
+        <button type="button" id="btn-player-fav" class="tool-chip" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span id="player-fav-label">Add to List</span>
+        </button>
+
+        <button type="button" id="btn-player-download" class="tool-chip">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span id="player-download-label">Download</span>
+        </button>
+
+        <button type="button" id="btn-dim-screen" class="tool-chip" aria-pressed="false" title="Dim screen for meditation or bedside listening">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span>Night Dim</span>
+        </button>
+      </div>
+
+      <p class="player-footnote" id="player-footnote">
+        Playing via the official YouTube embed player. Keep screen on (or tap Night Dim) while meditating.
+      </p>
+    </div>
+
+    <!-- OLED Night Dimmer Curtain -->
+    <div id="dim-curtain" class="dim-curtain" hidden>
+      <div class="dim-curtain-inner">
+        <p class="dim-title" id="dim-track-title"></p>
+        <p class="dim-timer" id="dim-timer-text">Screen dimmed · Audio stays awake</p>
+        <button type="button" id="btn-wake-dim" class="btn-outline-dim">Tap to Brighten</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sleep Timer Dialog -->
+  <dialog id="sleep-dialog" class="modal-dialog" aria-labelledby="sleep-dialog-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="sleep-dialog-title">Sleep Timer</h2>
+        <button type="button" class="icon-btn modal-close" data-close-dialog="sleep-dialog" aria-label="Close">✕</button>
+      </div>
+      <p class="modal-desc">Gently pause playback automatically after:</p>
+      <div class="sleep-grid">
+        <button type="button" class="sleep-option" data-sleep-min="10">10 min</button>
+        <button type="button" class="sleep-option" data-sleep-min="15">15 min</button>
+        <button type="button" class="sleep-option" data-sleep-min="20">20 min</button>
+        <button type="button" class="sleep-option" data-sleep-min="30">30 min</button>
+        <button type="button" class="sleep-option" data-sleep-min="45">45 min</button>
+        <button type="button" class="sleep-option" data-sleep-min="60">60 min</button>
+        <button type="button" class="sleep-option sleep-option-wide" data-sleep-min="end">End of current item</button>
+        <button type="button" class="sleep-option sleep-option-off" data-sleep-min="0">Turn timer off</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Official Download / YouTube Premium Handoff Dialog -->
+  <dialog id="download-dialog" class="modal-dialog" aria-labelledby="download-dialog-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="download-dialog-title">Download for Offline Play</h2>
+        <button type="button" class="icon-btn modal-close" data-close-dialog="download-dialog" aria-label="Close">✕</button>
+      </div>
+      <div id="download-dialog-body" class="download-body"></div>
+    </div>
+  </dialog>
+
+  <!-- Settings & Weekly Auto-Update Dialog -->
+  <dialog id="settings-dialog" class="modal-dialog" aria-labelledby="settings-dialog-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="settings-dialog-title">Library &amp; Weekly Updates</h2>
+        <button type="button" class="icon-btn modal-close" data-close-dialog="settings-dialog" aria-label="Close">✕</button>
+      </div>
+
+      <div class="settings-section">
+        <div class="stat-grid">
+          <div class="stat-box">
+            <span class="stat-value" id="stat-total-items">0</span>
+            <span class="stat-label">Official Items</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="stat-daily-count">0</span>
+            <span class="stat-label">In Daily List</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="stat-offline-count">0</span>
+            <span class="stat-label">Saved Offline</span>
+          </div>
+        </div>
+        <p class="settings-meta" id="settings-last-updated">Last checked: Built-in verified library</p>
+      </div>
+
+      <div class="settings-section">
+        <h3 class="settings-heading">Weekly Auto-Update</h3>
+        <p class="settings-note">
+          Satsang automatically checks once a week for new official uploads from Art of Living &amp; Gurudev channels — no app reinstall needed.
+        </p>
+
+        <label class="toggle-row" for="toggle-weekly-auto">
+          <span>Auto-check weekly on startup</span>
+          <input type="checkbox" id="toggle-weekly-auto" checked>
+        </label>
+
+        <div class="field-group">
+          <label for="input-yt-key" class="field-label">Optional YouTube Data API v3 Key (Free Tier)</label>
+          <input
+            type="password"
+            id="input-yt-key"
+            class="text-input"
+            placeholder="Optional — leave blank to use free weekly mirror"
+            autocomplete="off"
+          >
+          <p class="field-hint">
+            Leave blank for automatic zero-setup updates, or add your own free Google Cloud YouTube Data API key to fetch directly from the official channels. Stored only on your device.
+          </p>
+        </div>
+
+        <div class="settings-btn-row">
+          <button type="button" id="btn-save-key" class="btn-secondary">Save Settings</button>
+          <button type="button" id="btn-check-updates" class="btn-primary">Check for New Uploads</button>
+        </div>
+        <p id="update-status-msg" class="update-status-msg" role="status"></p>
+      </div>
+
+      <div class="settings-section settings-about">
+        <p><strong>100% Official &amp; Respectful</strong> · No ads, no login, zero running cost. Streams through the official YouTube embed player and never rips or converts YouTube audio.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Subtle Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

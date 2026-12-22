@@ -1,0 +1,41 @@
+name: Weekly Satsang Catalog Auto-Update
+
+on:
+  schedule:
+    # Runs every Sunday at 06:00 UTC (zero running cost on GitHub Actions free tier)
+    - cron: '0 6 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check official Art of Living channels for new uploads
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python3 scripts/weekly_update_catalog.py
+          python3 scripts/verify_catalog.py --prune
+
+      - name: Commit updated catalog if changed
+        run: |
+          if ! git diff --quiet data/catalog.json web/data/catalog.json docs/data/catalog.json; then
+            git config user.name "Satsang Weekly Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add data/catalog.json web/data/catalog.json docs/data/catalog.json
+            git commit -m "chore(catalog): weekly official Art of Living library update"
+            git push
+          else
+            echo "No new catalog changes this week."
+          fi

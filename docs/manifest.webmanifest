@@ -1,0 +1,27 @@
+{
+  "name": "Satsang — Art of Living Prayers, Chants & Bhajans",
+  "short_name": "Satsang",
+  "description": "A serene, ad-free library of official Art of Living & Gurudev Sri Sri Ravi Shankar prayers, Guru Puja, chants, Satsang bhajans, guided meditations, and Sudarshan Kriya-friendly music.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF6F0",
+  "theme_color": "#B85D19",
+  "lang": "en",
+  "categories": ["music", "lifestyle", "health"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
